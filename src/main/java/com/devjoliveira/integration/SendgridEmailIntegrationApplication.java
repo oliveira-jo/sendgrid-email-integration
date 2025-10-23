@@ -1,4 +1,4 @@
-package com.devjoliveira.sendgrid_email_integration;
+package com.devjoliveira.integration;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
