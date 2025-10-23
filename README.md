@@ -1,5 +1,5 @@
 # SENDGRID EMAIL INTEGRATION
-This is a code that help a send email using a integration with your api and sendgrid mail.
+This is a project to help a send email using a integration with your api and sendgrid mail service.
 
 ## Pather Strategy Interface
 In this project the pattern strategy is apply in with two implementations:
